@@ -1,0 +1,14 @@
+{
+  "angular-schematics.schematicsDefaultOptions": {
+    "angular-component": {
+      "externalTemplate": true,
+      "skipStyle": true,
+      "skipTests": true,
+      "type": "component",
+      "skipChangeDetectionOnPush": true
+    },
+    "angular-page": {
+      "type": "component"
+    }
+  }
+}
