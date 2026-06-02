@@ -11,7 +11,8 @@ export class GifService {
     private http = inject(HttpClient);
 
     //INTERFACES
-    trendingGifs = signal<Gif[]>([])
+    trendingGifs = signal<Gif[]>([]);
+    trendingGifsLoading = signal(true);
 
     constructor(){
         this.loadTrendingGifs();
@@ -29,6 +30,7 @@ export class GifService {
             .subscribe( (resp) => {
                 const gifs = GifMapper.mapGiphyItemsToGifArray(resp.data);
                 console.log({gifs});
+                this.trendingGifs.set(gifs);
             });
     }
 
