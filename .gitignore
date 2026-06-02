@@ -5,7 +5,11 @@
 /tmp
 /out-tsc
 /bazel-out
-/enviroments
+
+
+
+#Angular enviroments
+/src/enviroments
 
 # Node
 /node_modules
