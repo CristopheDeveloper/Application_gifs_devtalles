@@ -9,7 +9,7 @@
 
 
 #Angular enviroments
-/src/enviroments
+/src/environments/
 
 # Node
 /node_modules
